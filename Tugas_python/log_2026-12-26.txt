@@ -1,0 +1,3 @@
+[2026-12-26 23:17:41] [INFO] Program dimulai
+[2026-12-26 23:17:41] [WARNING] Memori hampir penuh
+[2026-12-26 23:17:41] [ERROR] Terjadi kesalahan pada sistem

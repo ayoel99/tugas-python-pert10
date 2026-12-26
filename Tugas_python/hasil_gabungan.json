@@ -1,0 +1,26 @@
+[
+    {
+        "NIM": "101",
+        "Nama": "Andi",
+        "Jurusan": "Manajemen",
+        "Nilai": 85.0
+    },
+    {
+        "NIM": "102",
+        "Nama": "Budi",
+        "Jurusan": "Akuntansi",
+        "Nilai": 90.0
+    },
+    {
+        "NIM": "103",
+        "Nama": "Citra",
+        "Jurusan": "Ekonomi",
+        "Nilai": 88.0
+    },
+    {
+        "NIM": "104",
+        "Nama": "Dina",
+        "Jurusan": "Bisnis",
+        "Nilai": 92.0
+    }
+]

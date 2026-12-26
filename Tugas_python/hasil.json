@@ -1,0 +1,22 @@
+[
+    {
+        "Nama": "Andi",
+        "Umur": "20",
+        "Kota": "Jakarta"
+    },
+    {
+        "Nama": "Budi",
+        "Umur": "21",
+        "Kota": "Bandung"
+    },
+    {
+        "Nama": "Citra",
+        "Umur": "19",
+        "Kota": "Surabaya"
+    },
+    {
+        "Nama": "Dina",
+        "Umur": "22",
+        "Kota": "Tasikmalaya"
+    }
+]

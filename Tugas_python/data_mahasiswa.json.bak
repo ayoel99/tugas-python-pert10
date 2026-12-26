@@ -1,0 +1,17 @@
+[
+    {
+        "NIM": "101",
+        "Nama": "Andi",
+        "Jurusan": "Manajemen"
+    },
+    {
+        "NIM": "102",
+        "Nama": "Budi",
+        "Jurusan": "Akuntansi"
+    },
+    {
+        "NIM": "103",
+        "Nama": "Citra",
+        "Jurusan": "Ekonomi"
+    }
+]
